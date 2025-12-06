@@ -374,7 +374,8 @@ a {
   .nav {
     margin-left: 0;
     margin-right: 0;
-    padding: 0 1rem;
+    /* padding: 0 1rem; */
+    padding: 1.2rem;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
