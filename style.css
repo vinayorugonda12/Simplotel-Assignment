@@ -170,8 +170,8 @@ a {
 /* Container for image grid and content card */
 .second-container {
   display: flex;
-  margin-top: 1rem;
-  background: linear-gradient(to right, #f8e7a6, #f6c0c9);
+  /* margin-top: 1rem; */
+background: linear-gradient(0deg,rgb(219, 219, 106) 0%, rgba(237, 128, 119, 1) 100%);
   justify-content: center;
   align-items: center;
   gap: 40px;
