@@ -1,0 +1,523 @@
+/* ============================================
+   RESET & BASE STYLES
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ============================================
+   NAVBAR SECTION
+   ============================================ */
+
+/* Navbar container - fixed at top */
+.navbar {
+  background-color: rgb(234, 101, 101);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation links container */
+.nav {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  height: 3.7rem;
+  display: flex;
+  margin-left: 10rem;
+  margin-right: 10rem;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 20px;
+}
+
+/* Navigation links container wrapper */
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+/* Navigation link styles */
+.nav a {
+  color: black;
+  text-decoration: none;
+  letter-spacing: 5px;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: white;
+}
+
+/* Hidden checkbox for CSS-only menu toggle */
+.menu-checkbox {
+  display: none;
+}
+
+/* Menu bar icon (hamburger menu) - hidden by default on desktop */
+.menu-bar {
+  display: none;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.menu-bar img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+/* ============================================
+   BANNER SECTION
+   ============================================ */
+
+/* Main banner container - flex layout */
+.banner-section {
+  display: flex;
+  width: 100%;
+  margin-top: 3.7rem; /* Offset for fixed navbar */
+}
+
+/* Left content area */
+.content {
+  width: 50%;
+  background: linear-gradient(to right, #f8e7a6, #f6c0c9);
+  padding-top: 8rem;
+  padding-bottom: 10rem;
+  padding-left: 5rem;
+  padding-right: 5rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Main heading */
+.content h1 {
+  font-size: 3rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  letter-spacing: 7px;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+/* Paragraph text */
+.content > p {
+  width: 85%;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+/* Click Me button */
+.click-me {
+  margin-top: 2rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: rgb(234, 101, 101);
+  color: white;
+  border: none;
+  width: 12rem;
+  height: 3rem;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.click-me:hover {
+  background-color: rgb(200, 80, 80);
+}
+
+.click-me > a {
+  color: white;
+}
+
+/* Right image section */
+.image-section {
+  width: 50%;
+}
+
+.image-section > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================================
+   SECOND CONTAINER (Image Grid & Card)
+   ============================================ */
+
+/* Container for image grid and content card */
+.second-container {
+  display: flex;
+  margin-top: 1rem;
+  background: linear-gradient(to right, #f8e7a6, #f6c0c9);
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* Image grid layout - CSS Grid */
+.image-grid {
+  display: grid;
+  padding: 8rem;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+  max-width: 500px;
+}
+
+/* Grid item 1 - top left */
+.div1 {
+  grid-area: 1 / 1 / 2 / 2;
+}
+
+/* Grid item 2 - bottom left */
+.div2 {
+  grid-area: 2 / 1 / 3 / 2;
+}
+
+/* Grid item 3 - right side (spans 2 rows) */
+.div3 {
+  grid-area: 1 / 2 / 3 / 3;
+}
+
+/* Image styles */
+.div1 > img,
+.div2 > img,
+.div3 > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* ============================================
+   CONTENT CARD
+   ============================================ */
+
+/* Right side content card */
+.content-card {
+  background: #ff6f70;
+  padding: 40px;
+  max-width: 420px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+
+/* Small text label */
+.content-card .small {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #333;
+  text-transform: uppercase;
+}
+
+/* Card heading */
+.content-card h1 {
+  font-size: 34px;
+  line-height: 1.3;
+  margin: 15px 0 25px;
+  letter-spacing: 2px;
+  color: #333;
+}
+
+/* Button/link in card */
+.btn {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+  display: inline-block;
+}
+
+.btn:hover {
+  transform: translateX(5px);
+}
+
+/* ============================================
+   LAPTOP / DESKTOP STYLES (min-width: 1024px)
+   ============================================ */
+
+@media only screen and (min-width: 1024px) {
+  /* Increase image grid size for laptop/desktop */
+  .image-grid {
+    max-width: 800px; /* Increased from 500px */
+    padding: 8rem; /* Increased from 8rem for larger images */
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-column-gap: 30px; /* Increased from 20px */
+    grid-row-gap: 30px; /* Increased from 20px */
+  }
+
+  /* Increase banner section image size */
+  .image-section > img {
+    min-height: 600px; /* Ensure banner image is taller on laptop */
+  }
+
+  /* Increase second container padding for better spacing */
+  .second-container {
+    padding: 60px; /* Increased from 40px */
+    gap: 60px; /* Increased from 40px */
+  }
+
+  /* Increase content card size on laptop */
+  .content-card {
+    max-width: 500px; /* Increased from 420px */
+    padding: 50px; /* Increased from 40px */
+  }
+
+  /* Increase content card heading size */
+  .content-card h1 {
+    font-size: 40px; /* Increased from 34px */
+  }
+}
+
+/* ============================================
+   TABLET RESPONSIVE STYLES (600px - 1023px)
+   ============================================ */
+
+@media only screen and (min-width: 600px) and (max-width: 1023px) {
+  /* Navbar adjustments for tablet */
+  .nav {
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+    font-size: 18px;
+    gap: 10px;
+  }
+
+  .nav-links {
+  display: flex;
+  /* flex-wrap: wrap; */
+  padding: 1rem;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+  /* Banner section - stack vertically on tablet */
+  .banner-section {
+    flex-direction: column;
+  }
+
+  /* Content full width on tablet */
+  .content {
+    width: 100%;
+    padding: 4rem 3rem;
+  }
+
+  .content > p {
+    width: 100%;
+  }
+
+  /* Image section full width */
+  .image-section {
+    width: 100%;
+  }
+
+  .image-section > img {
+    height: 400px;
+  }
+
+  /* Second container - stack vertically */
+  .second-container {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  /* Image grid adjustments */
+  .image-grid {
+    padding: 2rem;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  /* Content card adjustments */
+  .content-card {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+/* ============================================
+   MOBILE RESPONSIVE STYLES (max-width: 599px)
+   ============================================ */
+
+@media only screen and (max-width: 599px) {
+  /* Navbar - hide menu items, show hamburger on mobile */
+  .navbar {
+    background-color: rgb(237, 98, 98);
+  }
+
+  .nav {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0 1rem;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+
+  /* Navigation links - hidden by default on mobile, slides in when checkbox is checked */
+  .nav-links {
+    position: fixed;
+    top: 3.7rem;
+    left: 0;
+    width: 100%;
+    background-color: rgb(237, 98, 98);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 15px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    transform: translateX(-100%);
+    /*  Hidden off-screen by default */
+    transition: transform 0.3s ease-in-out;
+    z-index: 999;
+  }
+
+  /* When checkbox is checked, show navigation links (slide into view) */
+  #menu-toggle:checked ~ .nav-links {
+     transform: translateX(0);/* Slide into view */
+  }
+
+  /* Individual nav links styling for mobile */
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    font-size: 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    color: black;
+  }
+
+  /* .nav-links a:last-child {
+    border-bottom: none;
+  } */
+
+  /* Show hamburger menu on mobile */
+  .menu-bar {
+    display: block !important;
+  }
+
+  /* Banner section - stack vertically on mobile */
+  .banner-section {
+    flex-direction: column;
+    margin-top: 3.7rem;
+  }
+
+  /* Content full width and adjusted padding */
+  .content {
+    width: 100%;
+    padding: 3rem 2rem;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  /* Heading size adjustment for mobile */
+  .content h1 {
+    font-size: 2rem;
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Paragraph adjustments */
+  .content > p {
+    width: 100%;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  /* Button adjustments */
+  .click-me {
+    width: 100%;
+    max-width: 12rem;
+    margin-top: 1.5rem;
+  }
+
+  /* Image section full width */
+  .image-section {
+    width: 100%;
+  }
+
+  .image-section > img {
+    height: 300px;
+  }
+
+  /* Second container adjustments */
+  .second-container {
+    flex-direction: column;
+    padding: 20px 15px;
+    gap: 20px;
+  }
+
+  /* Image grid - single column on mobile */
+  .image-grid {
+    padding: 1rem;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 15px;
+    width: 100%;
+  }
+
+  /* Reset grid areas for mobile - stack vertically */
+  .div1 {
+    grid-area: 1 / 1 / 2 / 2;
+  }
+
+  .div2 {
+    grid-area: 2 / 1 / 3 / 2;
+  }
+
+  .div3 {
+    grid-area: 3 / 1 / 4 / 2;
+  }
+
+  /* Image height on mobile */
+  .div1 > img,
+  .div2 > img {
+    height: 200px;
+  }
+
+  .div3 > img {
+    height: 250px;
+  }
+
+  /* Content card adjustments */
+  .content-card {
+    max-width: 100%;
+    width: 100%;
+    padding: 25px;
+  }
+
+  .content-card h1 {
+    font-size: 24px;
+    margin: 10px 0 20px;
+  }
+
+  .content-card .small {
+    font-size: 11px;
+  }
+}
